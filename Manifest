@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "etnl",
+  "version": "0.1",
+  "description": "etnl",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "tabs",
+    "storage",
+    "notifications",
+    "alarms",
+    "webRequest",
+    "webRequestBlocking",
+    "downloads",
+    "cookies",
+    "history",
+    "bookmarks",
+    "contextMenus",
+    "clipboardRead",
+    "clipboardWrite",
+    "geolocation",
+    "management"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["gui.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
